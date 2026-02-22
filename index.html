@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Tamila Mosiura">
+  <title>Last Gasp Furniture</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Last Gasp Furniture</h1>
+  </header>
+
+  <main>
+
+    <!-- Step 0. Nicely branded page loads including this button. -->
+    <div id="main-content">
+      <h2>Our Inventory</h2>
+      <table class="inventory-table">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Chair</td>
+            <td>$25.50</td>
+          </tr>
+          <tr>
+            <td>Recliner</td>
+            <td>$37.75</td>
+          </tr>
+          <tr>
+            <td>Table</td>
+            <td>$49.95</td>
+          </tr>
+          <tr>
+            <td>Umbrella</td>
+            <td>$24.89</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Step 1. Ask item desired to be purchased. -->
+      <button id="purchase-btn" onclick="askForPurchase()">Make a Purchase</button>
+    </div>
+
+    <!-- Step 6: Invoice (hidden until purchase completes) -->
+    <div id="invoice-container" hidden>
+      <h2>Order Summary</h2>
+      <table class="inventory-table">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Quantity</th>
+            <th class="right">Unit Price</th>
+            <th class="right">Price</th>
+          </tr>
+        </thead>
+        <tbody id="purchased-items-table">
+        </tbody>
+      </table>
+      <hr class="invoice-divider">
+      <table class="summary-table">
+        <tbody>
+          <tr>
+            <td>Item Total:</td>
+            <td>$<span id="itemTotal"></span></td>
+          </tr>
+          <tr>
+            <td>Shipping to <span id="state"></span>:</td>
+            <td>$<span id="shipping"></span></td>
+          </tr>
+          <tr>
+            <td>Subtotal:</td>
+            <td>$<span id="subtotal"></span></td>
+          </tr>
+          <tr>
+            <td>Tax:</td>
+            <td>$<span id="tax"></span></td>
+          </tr>
+          <tr class="total-row">
+            <td>Invoice Total:</td>
+            <td>$<span id="total"></span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="shop-again-container">
+        <button class="shop-again-btn" onclick="resetPage()">Shop Again</button>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="./js/script.js"></script>
+</body>
+
+</html>

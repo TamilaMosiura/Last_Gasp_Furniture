@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background-color: #fff;
+    color: #000;
+    line-height: 1.45;
+}
+
+header {
+    padding: 14px 24px;
+    border-bottom: 1px solid #ccc;
+    background-color: #fff;
+    text-align: center;
+
+    h1 {
+        font-size: 1.3rem;
+        font-weight: bold;
+    }
+}
+
+main {
+    margin: 28px auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: center;
+}
+
+#main-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 300px;
+}
+
+#main-content h2,
+#invoice-container h2 {
+    width: 100%;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.inventory-table {
+    border-collapse: collapse;
+    margin-bottom: 16px;
+
+
+    th,
+    td {
+        border: 1px solid #bbb;
+        padding: 6px 20px 6px 8px;
+        text-align: left;
+    }
+
+    th {
+        background-color: #efefef;
+        font-weight: bold;
+    }
+}
+
+#purchase-btn {
+    padding: 5px 18px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ececec;
+    border: 1px solid #aaa;
+    cursor: pointer;
+}
+
+#purchase-btn:hover {
+    background-color: #ddd;
+}
+
+.invoice-divider {
+    border: none;
+    border-top: 1px solid #888;
+    margin: 10px 0;
+}
+
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    td {
+        font-size: 14px;
+        padding: 2px 0;
+    }
+
+    td:first-child {
+        font-weight: bold;
+        text-align: left;
+        width: 65%;
+    }
+
+    td:last-child {
+        text-align: left;
+    }
+}
+
+.total-row td {
+    border-top: 1px solid #000;
+    padding-top: 5px;
+}
+
+.free-shipping-note {
+    font-size: 12px;
+    color: green;
+    font-weight: normal;
+}
+
+.shop-again-container {
+    margin-top: 18px;
+    text-align: center;
+}
+
+.shop-again-btn {
+    padding: 4px 16px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ececec;
+    border: 1px solid #aaa;
+    cursor: pointer;
+}
+
+.shop-again-btn:hover {
+    background-color: #ddd;
+}
